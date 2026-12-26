@@ -4,11 +4,9 @@
 
 </div>
 
-Self-taught student, really into _**low-level computing**_.
+Computer Science and self-taught student, really into _**low-level computing**_.
 
-I like understanding what's actually happening under the hood. So far I've studied _**C**_ and _**x86 assembly (NASM)**_, and I use _**linux**_ as my daily environment.
-
-Next, I'm going to study _**operating systems**_, just as a hobby. I want to understand what sits between the hardware and the programs I write.
+I like understanding what's actually happening under the hood. So far I've studied _**C**_ and I use void _**linux**_ btw.
 
 ---
 
@@ -16,9 +14,9 @@ Next, I'm going to study _**operating systems**_, just as a hobby. I want to und
 
 ### My Goal
 
+Contribute to open source C projects.
 
-I'm aiming at embedded systems and performance-oriented programming.
-
+Work with C/C++ programming languages.
 
 ---
 
